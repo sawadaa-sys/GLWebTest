@@ -2,7 +2,7 @@
     "popup2025": [
         {
             "app": "architect",
-            "url": "https://archi.fukuicompu.co.jp/popup/2604gla_update.html",
+            "url": "https://archi.fukuicompu.co.jp/popup/launch_gl_2612_chatbot_gla26.html",
             "width": 690,
             "height": 527,
             "activationDateTime": "2026-01-07 10:00:00",
@@ -10,7 +10,7 @@
         },
         {
             "app": "construction",
-            "url": "https://archi.fukuicompu.co.jp/popup/2603glc_tour2.html",
+            "url": "https://archi.fukuicompu.co.jp/popup/launch_gl_2612_chatbot_glc26.html",
             "width": 690,
             "height": 527,
             "activationDateTime": "2026-03-18 09:00:00",
