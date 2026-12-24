@@ -5,16 +5,16 @@
             "url": "https://archi.fukuicompu.co.jp/popup/launch_gl_2612_chatbot_gla26.html",
             "width": 690,
             "height": 527,
-            "activationDateTime": "2025-12-23 10:00:00",
-            "notes": "GLOOBE Architect 2025 ポップアップ表示内容のURL"
+            "activationDateTime": "2026-12-23 10:00:00",
+            "notes": "GLOOBE Architect 2026 ポップアップ表示内容のURL"
         },
         {
             "app": "construction",
             "url": "https://archi.fukuicompu.co.jp/popup/launch_gl_2612_chatbot_glc26.html",
             "width": 690,
             "height": 527,
-            "activationDateTime": "2025-12-23 09:00:00",
-            "notes": "GLOOBE Construction 2025 ポップアップ表示内容のURL"
+            "activationDateTime": "2026-12-23 09:00:00",
+            "notes": "GLOOBE Construction 2026 ポップアップ表示内容のURL"
         }
     ],
      "document2025": [
